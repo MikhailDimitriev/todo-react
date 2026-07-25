@@ -33,7 +33,7 @@ const TodoItem = (props) => {
         ${appearingTaskId === id ? styles.isAppearing : ''}
       `}
       ref={id === firstIncompleteTaskId ? firstIncompleteTaskRef : null}
-    >serverAPI
+    >
       <input
         className={styles.checkbox}
         id={id}
